@@ -20,4 +20,5 @@ Se conservan los datos originales. Cada gráfico omite solo los anuncios que car
 
 El archivo `render.yaml` define un servicio gratuito. También puede configurarse manualmente con `pip install -r requirements.txt` como comando de construcción y `streamlit run app.py --server.address 0.0.0.0 --server.port $PORT` como comando de inicio.
 
-Enlace público: pendiente de desplegar y verificar. El proyecto todavía no está listo para enviarse a revisión hasta completar ese paso.
+Aplicación en Render: [Explorador de vehículos usados](https://tripleten-sprint-7-vehiculos.onrender.com/).
+
